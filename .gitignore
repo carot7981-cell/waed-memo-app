@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+*.exe
+.streamlit/secrets.toml
+mobile_tunnel*.log
+cloudflared*.log
+streamlit*.log
